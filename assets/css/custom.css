@@ -1,0 +1,20 @@
+/* Custom CSS untuk versi Bootstrap (Modul 11C, Checkpoint 12).
+   Bootstrap menangani pola umum; file ini hanya untuk kebutuhan khusus. */
+
+.stat-card {
+  transition: transform 0.2s ease;
+}
+.stat-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Bootstrap tidak punya utility ukuran piksel tetap untuk thumbnail */
+.table-photo {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+}
+.table-audio {
+  width: 210px;
+  max-width: 100%;
+}

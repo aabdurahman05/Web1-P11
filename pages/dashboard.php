@@ -31,6 +31,8 @@ require_once __DIR__ . "/../config/auth.php";
   <div class="cards">
     <div class="card"><h3>CRUD Mahasiswa</h3><p>Fitur lama dari sesi sebelumnya.</p><a class="btn" href="../crud/index.php">Buka</a></div>
     <div class="card"><h3>CRUD Media</h3><p>Fitur baru Sesi 10: upload file.</p><a class="btn" href="../crud-media/index.php">Buka</a></div>
+    <div class="card"><h3>CRUD Media - Bootstrap</h3><p>Sesi 11C: UI daftar media dengan Bootstrap.</p><a class="btn" href="../crud-media/index_bootstrap.php">Buka</a></div>
+    <div class="card"><h3>CRUD Media - Tailwind</h3><p>Sesi 11D: UI daftar media dengan Tailwind CSS.</p><a class="btn" href="../crud-media/index_tailwind.php">Buka</a></div>
   </div>
 </section>
 </main>
